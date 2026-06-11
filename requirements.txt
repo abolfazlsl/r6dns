@@ -1,0 +1,2 @@
+# R6 DNS Finder — Python 3.10+ (exe build: pyinstaller)
+pyinstaller>=6.0
